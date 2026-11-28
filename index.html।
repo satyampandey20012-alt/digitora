@@ -1,0 +1,130 @@
+
+!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digitora - Premium Digital Services</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#080b16;color:#fff}
+header{height:70px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #252a3c}
+.logo{font-size:25px;font-weight:800;color:#a78bfa}
+nav a{color:#cbd0e1;text-decoration:none;margin-left:22px;font-size:14px}
+nav a:hover{color:#a78bfa}
+.hero{text-align:center;padding:100px 20px 85px;background:radial-gradient(ellipse at top,#282052 0%,#080b16 65%)}
+.tag{display:inline-block;<padding:9px 16px;border:1px solid #6553a8;border-radius:30px;color:#c4b5fd;font-size:12px}
+h1{font-size:clamp(38px,7vw,65px);line-height:1.12;margin:25px auto;max-width:850px}
+h1 span{color:#a78bfa}
+.hero p{color:#a8aec2;line-height:1.7;max-width:600px;margin:0 auto 30px}
+.btn{display:inline-block;background:#8055e8;color:white;padding:14px 25px;border-radius:9px;text-decoration:none;font-weight:bold}
+.btn2{display:inline-block;border:1px solid #454b62;color:white;padding:13px 22px;border-radius:9px;text-decoration:none;margin-left:8px}
+section{padding:65px 6%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:32px;margin-bottom:12px}
+.heading p{color:#9ba3ba}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#111728;border:1px solid #293149;padding:25px;border-radius:15px;transition:.2s}
+.card:hover{transform:translateY(-5px);border-color:#9878ef}
+.emoji{font-size:30px;margin-bottom:18px}
+.card h3{margin-bottom:12px}
+.card p{color:#a4abc0;font-size:14px;line-height:1.6;margin-bottom:18px}
+.card a{color:#b7a1ff;text-decoration:none;font-weight:bold}
+.price{font-size:30px;font-weight:bold;margin:18px 0}
+.price small{font-size:13px;color:#a4abc0}
+footer{text-align:center;padding:35px 15px;color:#929bb2;border-top:1px solid #252a3c}
+@media(max-width:600px){
+nav a{margin-left:10px;font-size:12px}
+header{padding:0 4%}
+.hero{padding-top:75px}
+.btn2{margin:12px 0 0}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">DIGITORA.</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+<div class="tag">✦ YOUR DIGITAL WORLD, ONE PLATFORM</div>
+<h1>Everything Digital.<br><span>One Destination.</span></h1>
+<p>Discover premium AI tools, online courses and digital products. Everything you need to grow in the digital world.</p>
+<a href="#services" class="btn">Explore Services →</a>
+<a href="#pricing" class="btn2">View Plans</a>
+</div>
+
+<section id="services">
+<div class="heading">
+<h2>Explore Our Services</h2>
+<p>Powerful digital resources for your growth.</p>
+</div>
+<div class="grid">
+<div class="card">
+<div class="emoji">🤖</div>
+<h3>AI Tools</h3>
+<p>Explore intelligent tools to improve your productivity.</p>
+<a href="#pricing">Explore →</a>
+</div>
+<div class="card">
+<div class="emoji">🎓</div>
+<h3>Online Courses</h3>
+<p>Learn new skills with structured digital courses.</p>
+<a href="#pricing">Explore →</a>
+</div>
+<div class="card">
+<div class="emoji">📚</div>
+<h3>E-Books</h3>
+<p>Discover useful guides, books and learning resources.</p>
+<a href="#pricing">Explore →</a>
+</div>
+<div class="card">
+<div class="emoji">🎨</div>
+<h3>Digital Templates</h3>
+<p>Ready-to-use digital resources for your projects.</p>
+<a href="#pricing">Explore →</a>
+</div>
+</div>
+</section>
+
+<section id="pricing">
+<div class="heading">
+<h2>Choose Your Plan</h2>
+<p>Start free and upgrade when you are ready.</p>
+</div>
+<div class="grid">
+<div class="card">
+<h3>Free Plan</h3>
+<div class="price">₹0 <small>/ forever</small></div>
+<p>Access selected free resources.</p>
+<a href="#home">Get Started →</a>
+</div>
+<div class="card">
+<h3>Premium Plan</h3>
+<div class="price">₹299 <small>/ month</small></div>
+<p>Designed for access to premium digital services.</p>
+<a href="#home">Explore Premium →</a>
+</div>
+<div class="card">
+<h3>Yearly Plan</h3>
+<div class="price">₹2,499 <small>/ year</small></div>
+<p>One yearly membership for digital services.</p>
+<a href="#home">Explore Yearly →</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="logo">DIGITORA.</div>
+<p style="margin-top:12px">All Premium Digital Services. One Platform.</p>
+<p style="margin-top:18px;font-size:12px">© 2026 Digitora. All rights reserved.</p>
+</footer>
+</body>
+</html>
